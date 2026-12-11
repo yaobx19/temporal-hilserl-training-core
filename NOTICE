@@ -1,0 +1,8 @@
+Temporal HIL-SERL training core
+
+Derived from the HIL-SERL project (https://github.com/rail-berkeley/hil-serl),
+distributed under the Apache License, Version 2.0.
+The original license text is retained in LICENSE.
+
+This training-only adaptation reorganizes the temporal network and learning
+updates from experiment snapshot 0e0f17a0c00524a7de212b9b0ee0af110cc504c2.
