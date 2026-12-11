@@ -1,6 +1,6 @@
 # Temporal HIL-SERL training core
 
-Franka 光模块任务的训练核心，使用 JAX、Flax 和 Optax。代码从 `84000` 对应工程提炼，保留 SFT → 双池 SAC 的网络和训练规则。
+插入任务的训练核心，使用 JAX、Flax 和 Optax。
 
 | 文件 | 内容 |
 |---|---|
