@@ -72,4 +72,4 @@ RL 从 SFT 接续编码器和 Actor，重新初始化双 Critic、目标网络�
 
 ## 来源
 
-基于项目冻结提交 `0e0f17a0c00524a7de212b9b0ee0af110cc504c2` 的训练部分重组，保留 [HIL-SERL](https://github.com/rail-berkeley/hil-serl) 的 Apache-2.0 许可。该目录的改动包括固定模型结构、集中共享编码器、合并训练函数及移除硬件运行依赖。许可和来源见 `LICENSE`、`NOTICE`。
+保留 [HIL-SERL](https://github.com/rail-berkeley/hil-serl) 的 Apache-2.0 许可。该目录的改动包括固定模型结构、集中共享编码器、合并训练函数及移除硬件运行依赖。许可和来源见 `LICENSE`、`NOTICE`。
